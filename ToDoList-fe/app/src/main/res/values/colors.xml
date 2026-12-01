@@ -2,4 +2,15 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="primary">#2563EB</color>
+    <color name="primary_dark">#1D4ED8</color>
+    <color name="bg_light">#F8FAFC</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="status_pending">#64748B</color>
+    <color name="status_progress">#0284C7</color>
+    <color name="status_reported">#D97706</color>
+    <color name="status_approved">#16A34A</color>
+    <color name="status_revision">#DC2626</color>
+    <color name="status_overdue">#B91C1C</color>
 </resources>

@@ -2,9 +2,11 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
-    <color name="primary">#2563EB</color>
-    <color name="primary_dark">#1D4ED8</color>
-    <color name="bg_light">#F8FAFC</color>
+    <color name="primary">#1E60F5</color>
+    <color name="primary_dark">#1547C8</color>
+    <color name="primary_soft">#EFF6FF</color>
+    <color name="bg_light">#F4F7FB</color>
+    <color name="card_stroke">#E2E8F0</color>
     <color name="text_primary">#0F172A</color>
     <color name="text_secondary">#64748B</color>
     <color name="status_pending">#64748B</color>
